@@ -60,10 +60,10 @@
 ### 🎓 Education & Experience
 | 기간 | 내용 |
 | :-- | :-- |
-| `2026.08 – Present` | **[HYUNDAI] AI Insight Campus** · AI 서비스 개발과정 |
-| `2026.01 – 2026.06` | **UPV (Universidad del País Vasco)** · Software Engineering |
-| `2023.07 – 2024.02` | **42 Seoul** · La Piscine |
-| `2021.03 – Present` | **세종대학교** · 소프트웨어학과 |
+| 2026.08 – Present | **[HYUNDAI] AI Insight Campus** · AI 서비스 개발과정 |
+| 2026.01 – 2026.06 | **UPV (Universidad del País Vasco)** · Software Engineering |
+| 2023.07 – 2024.02 | **42 Seoul** · La Piscine |
+| 2021.03 – Present | **세종대학교** · 소프트웨어학과 |
  
 ---
  

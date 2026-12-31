@@ -16,7 +16,6 @@
 | **Test & DevOps** | ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white&style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square) ![Vercel](https://img.shields.io/badge/Vercel-000000?logo=vercel&logoColor=white&style=flat-square) ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black&style=flat-square) |
 
 ---
----
  
 ### 🌱 Currently Exploring
 * **LLM 서비스 백엔드**: FastAPI로 인증(JWT·세션)·ORM·비동기 처리를 갖춘 API 서버 개발
@@ -36,7 +35,7 @@
 > PDF의 텍스트·표·이미지를 분리해 각각 요약하고, **요약으로 검색한 뒤 원본으로 답변**하는 멀티모달 RAG
 * **기간**: 2026.11 (개인 프로젝트)
 * **기술**: LangChain MultiVectorRetriever, Unstructured, Chroma, OpenAI(VLM), Ollama
-* **결과**: 텍스트 RAG가 "정보 없음"이라 답한 그림 속 수치 질문에 원본 그림을 근거로 정확히 답변 (Before/After 비교)
+* **결과**: 텍스트 RAG가 "정보 없음"이라 답한 질문에, 그림에서 **97.21%** 를 찾아 정확히 답변 (Before/After 비교)
  
 #### 📚 [세종말싸미](https://github.com/Sejong-Balsamic/Malsami-FE) · 학업증진 플랫폼
 > 세종대학교 학생들이 학습 자료를 공유하고 질문·답변을 나누는 웹 서비스 · [서비스 바로가기](https://www.sejong-malsami.co.kr/)
@@ -46,14 +45,13 @@
 * **결과**: 실서비스 배포·운영, 프론트엔드 레포 **커밋 기여 1위 (482 commits)** · PR 100건+
  
 <details>
-<summary>🧪 More (학습·실습 레포)</summary>
+<summary>🧪 More (학습 기록·개인 작업)</summary>
  
 | 레포 | 내용 |
 | --- | --- |
-| [chatbot](https://github.com/thswogh/chatbot) | OpenAI API → LCEL → Tool Calling → RAG → 하이브리드 검색·RRF·리랭킹 → LangGraph 단계별 학습 |
-| [fashionRAG-assistant](https://github.com/thswogh/fashionRAG-assistant) | 이미지 임베딩 기반 패션 멀티모달 RAG + Streamlit 앱 |
-| [fastapi_memo](https://github.com/thswogh/fastapi_memo) | FastAPI · SQLAlchemy · MySQL 회원가입/로그인/메모 CRUD 앱 |
-| [review-thermo](https://github.com/thswogh/review-thermo) | 명세 → 테스트 → 구현 흐름으로 만든 리뷰 감성 분석 API (pytest, CI, Vercel) |
+| [TIL](https://github.com/thswogh/TIL) | LLM·RAG, 백엔드, 웹을 개념 지도와 테스트가 있는 실습 코드로 정리한 학습 기록 |
+| [pomodoro-timer](https://github.com/thswogh/pomodoro-timer) | Windows·macOS·Android용 아날로그 뽀모도로 타이머, 설치 파일 배포 |
+| [fashionRAG-assistant](https://github.com/thswogh/fashionRAG-assistant) | CLIP 이미지 임베딩으로 패션 사진 100장을 검색하는 멀티모달 RAG 실습 |
  
 </details>
  
@@ -61,11 +59,11 @@
  
 ### 🎓 Education & Experience
 | 기간 | 내용 |
-| --- | --- |
-| 2026 | **[HYUNDAI] AI Insight Campus** · AI 서비스 개발과정 |
-| 2026 | **UPV (Universidad del País Vasco)** · Software Engineering |
-| 2023 | **42 Seoul** · La Piscine |
-| 2021 ~ 2026 | **세종대학교** · 소프트웨어학과 |
+| :-- | :-- |
+| `2026.08 – Present` | **[HYUNDAI] AI Insight Campus** · AI 서비스 개발과정 |
+| `2026.01 – 2026.06` | **UPV (Universidad del País Vasco)** · Software Engineering |
+| `2023.07 – 2024.02` | **42 Seoul** · La Piscine |
+| `2021.03 – Present` | **세종대학교** · 소프트웨어학과 |
  
 ---
  
